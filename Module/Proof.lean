@@ -1,0 +1,1 @@
+/- Please paste the Lean source of Proof.lean, including the theorem statement. The supplied “Current Proof.lean” contains no Lean theorem to prove. -/
